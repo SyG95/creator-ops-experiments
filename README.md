@@ -16,6 +16,22 @@ I am not a professional developer. These experiments were built through AI-assis
 - [DISCLOSURE_POLICY.md](./DISCLOSURE_POLICY.md): what is intentionally excluded from public documents
 - [ROADMAP.md](./ROADMAP.md): directions I want to discuss with others
 
+## Feedback Welcome
+
+I am sharing this repository to invite discussion, not to present finished products.
+
+If you work with streamer workflows, creator operations, scheduling, reward tracking, poster preparation, VOD uploads, or AI-assisted tool building, I would appreciate your thoughts.
+
+Good feedback topics include:
+
+- Similar workflow problems you have seen in creator or streamer operations
+- Which experiments seem useful, unnecessary, risky, or hard to adopt
+- Privacy, safety, moderation, or operational concerns
+- Ideas for simplifying the tools before making them more powerful
+- Suggestions from developers, streamers, managers, editors, or community operators
+
+Please feel free to open an Issue. If GitHub Discussions are enabled later, broader ideas and experience-sharing topics are also welcome there.
+
 ## Important Context
 
 The projects are based on real observations, but the public documents are intentionally anonymized.
